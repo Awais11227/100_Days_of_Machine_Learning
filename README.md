@@ -269,8 +269,8 @@ jupyter notebook
 ## Connect
 
 - GitHub: [@Awais11227](https://github.com/Awais11227)
-- LinkedIn: _add your link_
-- Email: _add your email_
+- LinkedIn: [https://www.linkedin.com/in/awaismanzoor11227?utm_source=share_via&utm_content=profile&utm_medium=member_android]
+- Email: [awaismanzor125@gmail.com]
 
 If this repository helped you, please give it a star.
 
