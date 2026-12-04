@@ -202,7 +202,7 @@ Clustering and XGBoost.
 | 97 | DBSCAN | [`Day97_DBSCAN`](Day97_DBSCAN) |
 | 98 | DBSCAN: advantages & limitations | [`Day98_DBSCAN_Advantages_Limitations`](Day98_DBSCAN_Advantages_Limitations) |
 | 99 | DBSCAN implementation | [`Day99_DBSCAN_Implementation_Code`](Day99_DBSCAN_Implementation_Code) |
-| 100 | Final day: wrap-up / capstone (add your topic here) | _coming soon_ |
+| 100 | Final day: wrap-up / capstone  | Availbe on my Linkedin account |
 
 ## Projects
 
